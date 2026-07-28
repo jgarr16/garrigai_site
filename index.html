@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GarrigAI LLC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a1420;
+    --panel: #0f1e30;
+    --line: #1c3148;
+    --text: #eef2f6;
+    --text-dim: #9fb3c8;
+    --accent: #4f93cc;
+    --accent-light: #86bce6;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 1.5rem;
+  }
+
+  main {
+    width: 100%;
+    max-width: 560px;
+    text-align: center;
+  }
+
+  .logo {
+    width: 128px;
+    height: 128px;
+    margin: 0 auto 1.5rem;
+    display: block;
+  }
+
+  h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 2rem;
+    letter-spacing: 0.01em;
+    margin: 0 0 0.5rem;
+  }
+
+  .tagline {
+    color: var(--accent-light);
+    font-size: 1.05rem;
+    margin: 0 0 2.5rem;
+  }
+
+  .rule {
+    width: 64px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+    margin: 0 auto 2.5rem;
+  }
+
+  p.bio {
+    color: var(--text-dim);
+    font-size: 1rem;
+    line-height: 1.7;
+    text-align: left;
+    margin: 0 0 2rem;
+  }
+
+  .status {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    font-size: 0.95rem;
+    color: var(--text);
+    margin: 0 0 2rem;
+    text-align: left;
+  }
+
+  .status strong {
+    color: var(--accent-light);
+    font-weight: 500;
+  }
+
+  a.contact {
+    color: var(--accent-light);
+    text-decoration: none;
+    font-size: 0.95rem;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 2px;
+  }
+
+  a.contact:hover {
+    color: var(--text);
+    border-color: var(--text);
+  }
+
+  footer {
+    margin-top: 3rem;
+    color: var(--text-dim);
+    font-size: 0.8rem;
+    opacity: 0.6;
+  }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.png" alt="GarrigAI logo">
+  <h1>GarrigAI LLC</h1>
+  <p class="tagline">AI consulting, built on federal experience.</p>
+  <div class="rule"></div>
+
+  <p class="bio">
+    GarrigAI is led by John Garrigues, a retired NASA senior executive who served as Center CIO at NASA Ames. His background spans machine learning systems in federal agencies, IT leadership, and 22 years of military service in the Marine Corps and Army.
+  </p>
+
+  <div class="status">
+    <strong>GarrigAI is forming its services now.</strong> Reach out to talk.
+  </div>
+
+  <a class="contact" href="mailto:info@garrigai.com">info@garrigai.com</a>
+
+  <footer>&copy; 2026 GarrigAI LLC</footer>
+</main>
+</body>
+</html>
