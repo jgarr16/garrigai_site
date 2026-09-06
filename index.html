@@ -53,6 +53,16 @@
     margin: 0 0 0.5rem;
   }
 
+  h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 1.25rem;
+    letter-spacing: 0.01em;
+    margin: 2.5rem 0 1rem;
+    text-align: left;
+    color: var(--text);
+  }
+
   .tagline {
     color: var(--accent-light);
     font-size: 1.05rem;
@@ -71,7 +81,12 @@
     font-size: 1rem;
     line-height: 1.7;
     text-align: left;
-    margin: 0 0 2rem;
+    margin: 0 0 1.25rem;
+  }
+
+  p.bio strong {
+    color: var(--text);
+    font-weight: 500;
   }
 
   .status {
@@ -80,13 +95,47 @@
     padding: 1rem 1.25rem;
     font-size: 0.95rem;
     color: var(--text);
-    margin: 0 0 2rem;
+    margin: 0 0 1.25rem;
     text-align: left;
+    background: var(--panel);
   }
 
   .status strong {
     color: var(--accent-light);
     font-weight: 500;
+  }
+
+  .coming {
+    text-align: left;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 0 0 1.5rem;
+    color: var(--text);
+  }
+
+  .cta-wrap {
+    text-align: left;
+    margin: 0 0 2.5rem;
+  }
+
+  a.cta {
+    display: inline-block;
+    background: var(--accent);
+    color: #08121e;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 0.75rem 1.25rem;
+    border-radius: 8px;
+  }
+
+  a.cta:hover {
+    background: var(--accent-light);
+  }
+
+  .contact-wrap {
+    margin: 0 0 0.5rem;
   }
 
   a.contact {
@@ -113,19 +162,54 @@
 <body>
 <main>
   <img class="logo" src="logo.png" alt="GarrigAI logo">
-  <h1>GarrigAI LLC</h1>
-  <p class="tagline">AI consulting, built on federal experience.</p>
+  <h1>GarrigAI</h1>
+  <p class="tagline">We build things with AI that are worth using.</p>
   <div class="rule"></div>
 
   <p class="bio">
-    GarrigAI is led by John Garrigues, a retired NASA senior executive who served as Center CIO at NASA Ames. His background spans machine learning systems in federal agencies, IT leadership, and 22 years of military service in the Marine Corps and Army.
+    GarrigAI is a small, veteran-owned AI shop out of Texas. We consult, and we build — tools and automation for people's real problems.
+  </p>
+  <p class="bio">
+    We think AI matters less for what it can do in a demo than for what people can actually do with it. That means getting hands-on: finding the part that wastes time, causes friction, or simply does not work well enough, then building something better.
   </p>
 
+  <h2>Who we are</h2>
+  <p class="bio">
+    GarrigAI was founded by John Garrigues after a career spent solving technology problems in places where the systems had to work.
+  </p>
+  <p class="bio">
+    He spent 22 years in the Marine Corps and Army, then moved through software development and enterprise IT to senior executive roles at the Social Security Administration and NASA. He finished his government career as CIO of NASA Ames Research Center. Now he is back to building.
+  </p>
+  <p class="bio">
+    His brother, Chris, leads the idea and UX side of the company. Chris works directly with the people who will use each tool, learns what actually helps them, and shapes the product around that instead of around what looks good in a demo.
+  </p>
+
+  <h2>What we're building</h2>
+  <p class="bio">
+    Our first product is <strong>Sanity Check</strong>, a Mac app for an uncomfortable fact about AI:
+  </p>
   <div class="status">
-    <strong>GarrigAI is forming its services now.</strong> Reach out to talk.
+    <strong>One confident answer is still just one answer.</strong>
+  </div>
+  <p class="bio">
+    Sanity Check puts several AI models on the same problem independently, then lets you compare where they agree, where they disagree, and where something deserves another look. You chair the conversation. The models make their cases. Sanity Check helps you find where an answer may be wrong while being wrong is still cheap.
+  </p>
+  <p class="bio">
+    We are also building smaller tools, experiments, and automations of our own — often because something annoyed us enough to fix it.
+  </p>
+
+  <h2>What comes next</h2>
+  <p class="bio">
+    Sanity Check is nearing launch. GarrigAI is just getting started.
+  </p>
+  <p class="coming">Coming soon.</p>
+  <div class="cta-wrap">
+    <a class="cta" href="mailto:info@garrigai.com?subject=Notify%20me%20when%20Sanity%20Check%20launches">Notify me when Sanity Check launches</a>
   </div>
 
-  <a class="contact" href="mailto:info@garrigai.com">info@garrigai.com</a>
+  <div class="contact-wrap">
+    <a class="contact" href="mailto:info@garrigai.com">info@garrigai.com</a>
+  </div>
 
   <footer>&copy; 2026 GarrigAI LLC</footer>
 </main>
