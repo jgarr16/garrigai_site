@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>네이버 지도로 열기</title>
+<style>
+  html,body{margin:0;background:#111418;color:#e8eaed;font:20px/1.5 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",system-ui,sans-serif}
+  main{max-width:640px;margin:0 auto;padding:28px 20px}
+  a.btn{display:block;margin:22px 0 10px;padding:18px 20px;border-radius:14px;background:#03c75a;color:#06120a;font-weight:700;font-size:22px;text-align:center;text-decoration:none}
+  code{font-size:15px;word-break:break-all;color:#9aa0a6}
+  .hint{font-size:17px;color:#9aa0a6}
+</style>
+</head>
+<body>
+<main>
+  <h1 style="font-size:26px">네이버 지도 길찾기</h1>
+  <p class="hint" id="status">앱을 여는 중…</p>
+  <a class="btn" id="open" href="#">네이버 지도 앱에서 열기</a>
+  <p class="hint">앱이 안 열리면 위 버튼을 누르세요.<br>앱이 없으면 App Store로 이동합니다.</p>
+  <p><code id="url"></code></p>
+</main>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  function enc(s){ return encodeURIComponent(s || ""); }
+  var mode = (q.get("mode") || "car").toLowerCase();
+  if (["car","public","walk","bicycle"].indexOf(mode) < 0) mode = "car";
+  var p = [];
+  function add(k, v) { if (v !== null && v !== "" && v !== undefined) p.push(k + "=" + enc(v)); }
+  add("slat", q.get("slat")); add("slng", q.get("slng")); add("sname", q.get("sname"));
+  add("dlat", q.get("dlat")); add("dlng", q.get("dlng")); add("dname", q.get("dname"));
+  add("appname", "https://garrigai.com");
+  var nmap = "nmap://route/" + mode + "?" + p.join("&");
+  document.getElementById("url").textContent = nmap;
+  var btn = document.getElementById("open");
+  btn.href = nmap;
+  document.getElementById("status").textContent = "네이버 지도 앱을 여는 중…";
+  // try the app immediately; iOS shows a confirm dialog for scheme hand-off
+  location.replace(nmap);
+  setTimeout(function () {
+    document.getElementById("status").textContent =
+      "앱이 열리지 않았나요? 버튼을 눌러 보세요.";
+  }, 1200);
+})();
+</script>
+</body>
+</html>
